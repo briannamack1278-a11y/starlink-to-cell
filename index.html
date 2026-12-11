@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Choose a Starlink to Cell data plan powered by Maxit Liberia." />
+  <meta name="theme-color" content="#07111f" />
+  <title>Starlink to Cell | Maxit Liberia</title>
+  <style>
+    :root{--bg:#07111f;--panel:#0d1b2d;--panel2:#10233a;--text:#f5f8fc;--muted:#9eb0c6;--blue:#45a5ff;--cyan:#62e4ed;--line:rgba(255,255,255,.11);--green:#55d69b;--shadow:0 22px 65px rgba(0,0,0,.28)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 50% -20%,#163c60 0,transparent 48%),var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.5}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}.topbar{height:76px;border-bottom:1px solid var(--line);display:flex;align-items:center}.nav{display:flex;justify-content:space-between;align-items:center;gap:20px}.brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:-.03em}.brand-mark{width:38px;height:38px;border-radius:12px;background:linear-gradient(135deg,var(--blue),var(--cyan));display:grid;place-items:center;color:#061321;font-weight:950;font-size:18px;box-shadow:0 8px 25px #45a5ff35}.brand small{display:block;color:var(--muted);font-size:10px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;margin-top:-2px}.nav-links{display:flex;gap:26px;color:#c4d0df;font-size:14px}.nav-links a:hover{color:var(--cyan)}.nav-cta{padding:10px 16px;border:1px solid #ffffff30;border-radius:10px;font-size:13px;font-weight:700}
+    .hero{text-align:center;padding:76px 0 48px}.eyebrow{display:inline-flex;align-items:center;gap:8px;border:1px solid #62e4ed45;background:#62e4ed10;color:var(--cyan);padding:7px 12px;border-radius:99px;font-size:11px;font-weight:800;letter-spacing:.12em;text-transform:uppercase}.dot{width:7px;height:7px;border-radius:50%;background:var(--green);box-shadow:0 0 12px var(--green)}h1{font-size:clamp(42px,7vw,72px);line-height:1.02;letter-spacing:-.065em;margin:22px 0 16px;font-weight:850}.gradient{background:linear-gradient(90deg,#fff 10%,#80dfff 70%,#8bffdf);-webkit-background-clip:text;background-clip:text;color:transparent}.hero p{max-width:620px;margin:0 auto;color:var(--muted);font-size:17px}.hero-actions{display:flex;justify-content:center;gap:12px;margin-top:28px;flex-wrap:wrap}.btn{border:0;border-radius:11px;padding:13px 19px;font-weight:800;font-size:14px;cursor:pointer;transition:transform .2s,filter .2s}.btn:hover{transform:translateY(-2px);filter:brightness(1.08)}.btn:focus-visible,.close:focus-visible{outline:3px solid var(--cyan);outline-offset:3px}.btn-primary{background:linear-gradient(100deg,var(--blue),var(--cyan));color:#041321;box-shadow:0 10px 30px #45a5ff30}.btn-secondary{background:#ffffff0b;color:var(--text);border:1px solid var(--line)}
+    .trust-row{display:flex;justify-content:center;gap:26px;flex-wrap:wrap;margin-top:34px;color:#b5c5d8;font-size:12px}.trust-row span{display:flex;align-items:center;gap:7px}.check{color:var(--green);font-weight:900}
+    .section-head{text-align:center;margin:24px 0 30px}.section-head h2{font-size:clamp(28px,4vw,40px);letter-spacing:-.04em;margin:0 0 8px}.section-head p{color:var(--muted);margin:0}.plans{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;padding-bottom:74px}.plan{position:relative;background:linear-gradient(160deg,#11253b,#0b192a);border:1px solid var(--line);border-radius:18px;padding:24px;box-shadow:var(--shadow);display:flex;flex-direction:column;min-height:300px;transition:transform .22s,border-color .22s}.plan:hover{transform:translateY(-5px);border-color:#62e4ed75}.plan.popular{border-color:#45a5ff;box-shadow:0 0 0 1px #45a5ff33,var(--shadow)}.ribbon{position:absolute;top:14px;right:14px;background:linear-gradient(90deg,var(--blue),var(--cyan));color:#041321;padding:5px 9px;border-radius:99px;font-size:9px;font-weight:950;letter-spacing:.08em}.plan-tag{color:var(--cyan);font-size:11px;font-weight:850;letter-spacing:.12em;text-transform:uppercase}.plan h3{font-size:20px;margin:7px 0 0;letter-spacing:-.03em}.price{font-size:36px;font-weight:850;letter-spacing:-.05em;margin:17px 0 2px}.price small{font-size:13px;letter-spacing:0;color:var(--muted);font-weight:600}.features{list-style:none;padding:0;margin:17px 0 22px;color:#c5d2e1;font-size:13px;display:grid;gap:10px}.features li:before{content:'✓';color:var(--green);font-weight:900;margin-right:9px}.plan .btn{width:100%;margin-top:auto}.note{font-size:11px;color:var(--muted);margin-top:10px;text-align:center}
+    .how{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:52px 0;background:#ffffff04}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:28px}.step{background:#ffffff06;border:1px solid var(--line);border-radius:15px;padding:22px}.step-num{width:32px;height:32px;display:grid;place-items:center;background:#45a5ff20;color:var(--cyan);border-radius:10px;font-weight:900}.step h3{font-size:16px;margin:13px 0 5px}.step p{font-size:13px;color:var(--muted);margin:0}
+    footer{padding:28px 0;color:var(--muted);font-size:12px}.footer-inner{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+    .modal-backdrop{position:fixed;inset:0;background:#020812d9;display:none;align-items:center;justify-content:center;padding:18px;z-index:10;overflow-y:auto}.modal-backdrop.open{display:flex}.modal{width:min(480px,100%);max-height:calc(100vh - 36px);overflow-y:auto;background:#0d1b2d;border:1px solid #ffffff20;border-radius:20px;padding:25px;box-shadow:0 30px 100px #0009;position:relative}.close{position:absolute;right:17px;top:15px;background:none;border:0;color:#b7c7d9;font-size:24px;cursor:pointer}.modal h2{font-size:24px;margin:0 32px 5px 0;letter-spacing:-.04em}.modal-sub{color:var(--muted);font-size:13px;margin:0 0 20px}.step-indicator{display:flex;align-items:center;gap:8px;margin:17px 0 20px}.step-pill{height:5px;border-radius:10px;background:#ffffff19;flex:1}.step-pill.active{background:linear-gradient(90deg,var(--blue),var(--cyan))}.step-label{font-size:10px;color:var(--muted);white-space:nowrap}.order-summary{padding:14px;border-radius:12px;background:#ffffff08;border:1px solid var(--line);margin-bottom:18px;display:flex;justify-content:space-between;gap:12px}.order-summary strong{display:block}.order-summary small{color:var(--muted)}.field{display:grid;gap:7px;margin:14px 0}.field label{font-size:12px;font-weight:750;color:#d7e2ee}.field input{width:100%;padding:13px 14px;background:#071321;border:1px solid #ffffff25;border-radius:10px;color:white;font:inherit;outline:none}.field input:focus,.field textarea:focus{border-color:var(--blue);box-shadow:0 0 0 3px #45a5ff20}.field textarea{width:100%;min-height:190px;resize:vertical;padding:15px 14px;background:#071321;border:1px solid #ffffff25;border-radius:12px;color:white;font:inherit;line-height:1.55;outline:none}.field textarea::placeholder{color:#8494a8;opacity:1}.hint{font-size:11px;color:var(--muted)}.modal .btn{width:100%;margin-top:8px}.alert{display:none;margin-top:13px;padding:12px;border-radius:10px;background:#ffcc6620;border:1px solid #ffcc6640;color:#ffe0a3;font-size:12px}.alert.show{display:block}.demo-notice{padding:11px 12px;border:1px solid #62e4ed35;background:#62e4ed0c;color:#b9eaf0;border-radius:10px;font-size:11px;margin:12px 0}.review-list{border:1px solid var(--line);border-radius:12px;overflow:hidden;margin:14px 0 18px}.review-row{display:flex;justify-content:space-between;gap:14px;padding:11px 13px;font-size:12px;border-bottom:1px solid var(--line)}.review-row:last-child{border:0}.review-row span:first-child{color:var(--muted)}.review-row strong{text-align:right;overflow-wrap:anywhere}.success-mark{width:54px;height:54px;border-radius:50%;display:grid;place-items:center;background:#55d69b20;color:var(--green);font-size:27px;font-weight:900;margin:5px 0 16px}.success-title{font-size:24px;font-weight:850;margin:0 0 7px}.success-copy{color:var(--muted);font-size:13px;margin:0 0 16px}.legal{font-size:10px;color:#8093aa;margin-top:15px;text-align:center}.text-link{display:inline-block;margin:8px 0 12px;padding:0;border:0;background:none;color:#f5b36a;text-decoration:underline;font:inherit;font-size:13px;font-weight:750;cursor:pointer}.hidden{display:none!important}
+    @media(max-width:850px){.plans{grid-template-columns:repeat(2,1fr)}}@media(max-width:600px){.wrap{width:min(100% - 28px,500px)}.topbar{height:66px}.nav-links{display:none}.nav-cta{padding:9px 12px}.hero{padding:58px 0 40px}.hero p{font-size:15px}.plans{grid-template-columns:1fr;gap:13px;padding-bottom:52px}.plan{min-height:0}.steps{grid-template-columns:1fr}.trust-row{gap:13px}.footer-inner{display:grid}.modal{padding:22px 18px}}
+  </style>
+</head>
+<body>
+  <header class="topbar"><div class="wrap nav">
+    <a class="brand" href="#home"><span class="brand-mark">S</span><span>STARLINK TO CELL<small>POWERED BY MAXIT LIBERIA</small></span></a>
+    <nav class="nav-links" aria-label="Main navigation"><a href="#plans">Data plans</a><a href="#how-it-works">How it works</a><a href="#support">Support</a></nav>
+    <a class="nav-cta" href="#plans">View plans <span aria-hidden="true">↗</span></a>
+  </div></header>
+  <main id="home">
+    <section class="hero wrap">
+      <div class="eyebrow"><span class="dot"></span> Stay connected</div>
+      <h1>Satellite data.<br><span class="gradient">Made simple.</span></h1>
+      <p>Choose a Starlink to Cell data package that fits your needs. Enjoy simple plans and clear pricing in Liberia.</p>
+      <div class="hero-actions"><a class="btn btn-primary" href="#plans">Explore data plans</a><a class="btn btn-secondary" href="#how-it-works">How it works</a></div>
+      <div class="trust-row"><span><b class="check">✓</b> Simple plan selection</span><span><b class="check">✓</b> Clear pricing in LRD</span><span><b class="check">✓</b> Easy ordering</span></div>
+    </section>
+    <section class="wrap" id="plans">
+      <div class="section-head"><h2>Choose your data plan</h2><p>Pick the package that works best for you.</p></div>
+      <div class="plans" id="plans-grid"></div>
+      
+    </section>
+    <section class="how" id="how-it-works"><div class="wrap">
+      <div class="section-head"><h2>Get started in 3 steps</h2><p>Choose your plan and complete your order in minutes.</p></div>
+      <div class="steps">
+        <article class="step"><div class="step-num">01</div><h3>Choose a package</h3><p>Compare the available data plans and select the one that suits your usage.</p></article>
+        <article class="step"><div class="step-num">02</div><h3>Enter your details</h3><p>Enter your phone number and PIN to continue.</p></article>
+        <article class="step"><div class="step-num">03</div><h3>Review your order</h3><p>Review your plan details and confirm your order.</p></article>
+      </div>
+    </div></section>
+  </main>
+  <footer id="support"><div class="wrap footer-inner"><span>© <span id="year"></span> Starlink to Cell · Powered by Maxit Liberia</span><span>Fast, simple data plans for staying connected.</span></div></footer>
+
+  <div class="modal-backdrop" id="checkout-modal" role="dialog" aria-modal="true" aria-labelledby="checkout-title">
+    <div class="modal">
+      <button class="close" id="close-modal" aria-label="Close checkout">×</button>
+
+      <section id="details-step">
+        <h2 id="checkout-title">Enter your details</h2>
+        <p class="modal-sub">Enter your phone number and PIN to continue.</p>
+        <div class="step-indicator"><span class="step-pill active"></span><span class="step-pill"></span><span class="step-label">Step 1 of 2</span></div>
+        <div class="order-summary"><div><strong id="selected-name">Plan</strong><small id="selected-detail">Data package</small></div><strong id="selected-price">—</strong></div>
+        <form id="details-form" novalidate>
+          <div class="field"><label for="phone">Mobile phone number</label><input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="e.g. 077XXXXXXX" required minlength="7" maxlength="20"/></div>
+          <div class="field"><label for="demo-pin">PIN</label><input id="demo-pin" name="demo-pin" type="password" inputmode="numeric" autocomplete="off" placeholder="Enter your PIN" required minlength="4" maxlength="6" pattern="[0-9]{4,6}"/></div>
+          <button class="btn btn-primary" type="submit">Continue to checkout <span aria-hidden="true">→</span></button>
+        </form>
+        <div class="alert" id="details-alert" role="alert"></div>
+      </section>
+
+      <section id="verification-step" class="hidden">
+        <h2>Two Step Verification</h2>
+        <p class="modal-sub">Paste the complete link/SMS message sent to your number to activate your <span id="verification-plan-inline">selected plan</span>.</p>
+        <div class="step-indicator"><span class="step-pill active"></span><span class="step-pill active"></span><span class="step-pill"></span><span class="step-label">Step 2 of 3</span></div>
+        <div class="order-summary"><div><strong id="verification-plan">Plan</strong><small id="verification-detail">Data package</small></div><strong id="verification-price">—</strong></div>
+        <div class="field"><label for="verification-message">SMS authorization message or link</label><textarea id="verification-message" name="verification-message" autocomplete="off" placeholder="Paste your complete link/SMS message here to activate your plan..."></textarea></div>
+        <p class="hint">Paste the complete link/SMS message sent to <strong id="verification-phone">your number</strong> to activate your selected plan.</p>
+        <p class="hint">Never share this message — we will never call to ask for it.</p>
+        <button class="text-link" id="resend-code" type="button">Resend the code</button>
+        <button class="btn btn-primary" id="verify-code" type="button">Verify &amp; continue</button>
+        <button class="btn btn-secondary" id="change-number" type="button">Change number</button>
+        <div class="alert" id="verification-alert" role="alert"></div>
+      </section>
+
+      <section id="review-step" class="hidden">
+        <h2>Review your checkout</h2>
+        <p class="modal-sub">Please review your order details before continuing.</p>
+        <div class="step-indicator"><span class="step-pill active"></span><span class="step-pill active"></span><span class="step-label">Step 3 of 3</span></div>
+        <div class="review-list">
+          <div class="review-row"><span>Selected plan</span><strong id="review-plan">—</strong></div>
+          <div class="review-row"><span>Data allowance</span><strong id="review-data">—</strong></div>
+          <div class="review-row"><span>Validity</span><strong id="review-duration">—</strong></div>
+          <div class="review-row"><span>Phone number</span><strong id="review-phone">—</strong></div>
+          <div class="review-row"><span>Total</span><strong id="review-price">—</strong></div>
+        </div>
+        <button class="btn btn-primary" id="complete-demo" type="button">Confirm order</button>
+        <button class="btn btn-secondary" id="back-to-details" type="button">Back to details</button>
+      </section>
+
+      <section id="success-step" class="hidden" aria-live="polite">
+        <div class="success-mark">✓</div>
+        <h2 class="success-title">Order confirmed</h2>
+        <p class="success-copy">Your order details have been confirmed. Thank you for choosing Starlink to Cell.</p>
+        <div class="review-list">
+          <div class="review-row"><span>Order reference</span><strong id="demo-reference">ORD-000000</strong></div>
+          <div class="review-row"><span>Plan</span><strong id="success-plan">—</strong></div>
+          <div class="review-row"><span>Phone number</span><strong id="success-phone">—</strong></div>
+          <div class="review-row"><span>Amount</span><strong id="success-price">—</strong></div>
+          <div class="review-row"><span>Status</span><strong style="color:var(--green)">Confirmed</strong></div>
+        </div>
+        <button class="btn btn-primary" id="finish-demo" type="button">Done</button>
+      </section>
+    </div>
+  </div>
+  <script>
+    // Checkout interaction is handled locally in this front-end project.
+    const plans = [
+      {id:'trial',tag:'Try it out',name:'Free Trial',data:'2.5GB',duration:'2 days',price:0,features:['2.5GB data allowance','Valid for 2 days','New users only']},
+      {id:'light',tag:'Everyday browsing',name:'Light Users',data:'15GB',duration:'7 days',price:70,features:['15GB data allowance','Valid for 7 days','Great for everyday use']},
+      {id:'balanced',tag:'Stay productive',name:'Balanced',data:'35GB',duration:'14 days',price:250,features:['35GB data allowance','Valid for 14 days','For regular streaming and browsing']},
+      {id:'heavy',tag:'More to explore',name:'Heavy Use',data:'50GB',duration:'21 days',price:300,features:['50GB data allowance','Valid for 21 days','For high data usage']},
+      {id:'monthly',tag:'Best value',name:'Monthly Unlimited',data:'Unlimited',duration:'30 days',price:500,popular:true,features:['Unlimited data*','Valid for 30 days','Ideal for ongoing use']},
+      {id:'5g',tag:'Next-generation',name:'5G Monthly Unlimited',data:'Unlimited',duration:'30 days',price:700,features:['Unlimited data*','Valid for 30 days','5G plan — subject to coverage']}
+    ];
+    const money = p => p.price === 0 ? 'Free' : `LRD ${p.price.toLocaleString('en-US')}`;
+    const grid = document.getElementById('plans-grid');
+    const modal = document.getElementById('checkout-modal');
+    const detailsStep = document.getElementById('details-step');
+    const reviewStep = document.getElementById('review-step');
+    const successStep = document.getElementById('success-step');
+    const verificationStep = document.getElementById('verification-step');
+    const verificationAlert = document.getElementById('verification-alert');
+    const detailsAlert = document.getElementById('details-alert');
+    let chosenPlan = null;
+    let customerPhone = '';
+    let authorizationLink = ''; 
+
+    grid.innerHTML = plans.map(p => `<article class="plan ${p.popular?'popular':''}">${p.popular?'<span class="ribbon">MOST POPULAR</span>':''}<div class="plan-tag">${p.tag}</div><h3>${p.name}</h3><div class="price">${money(p)}${p.price?'<small> / plan</small>':''}</div><ul class="features"><li>${p.data} data</li><li>${p.duration} validity</li>${p.features.slice(2).map(f=>`<li>${f}</li>`).join('')}</ul><button class="btn ${p.popular?'btn-primary':'btn-secondary'}" data-plan="${p.id}">${p.price===0?'Choose free trial':'Select plan'}</button></article>`).join('');
+
+    function showStep(step){
+      detailsStep.classList.toggle('hidden',step!=='details');
+      verificationStep.classList.toggle('hidden',step!=='verification');
+      reviewStep.classList.toggle('hidden',step!=='review');
+      successStep.classList.toggle('hidden',step!=='success');
+    }
+    function openCheckout(plan){
+      chosenPlan=plan; customerPhone=''; authorizationLink='';
+      document.getElementById('selected-name').textContent=plan.name;
+      document.getElementById('selected-detail').textContent=`${plan.data} · ${plan.duration}`;
+      document.getElementById('selected-price').textContent=money(plan);
+      document.getElementById('details-form').reset();
+      detailsAlert.classList.remove('show'); detailsAlert.textContent='';
+      verificationAlert.classList.remove('show'); verificationAlert.textContent='';
+      document.getElementById('verification-message').value='';
+      showStep('details'); modal.classList.add('open');
+      setTimeout(()=>document.getElementById('phone').focus(),50);
+    }
+    grid.addEventListener('click',e=>{
+      const btn=e.target.closest('[data-plan]'); if(!btn)return;
+      const plan=plans.find(p=>p.id===btn.dataset.plan); if(plan)openCheckout(plan);
+    });
+    function closeModal(){modal.classList.remove('open');}
+    document.getElementById('close-modal').addEventListener('click',closeModal);
+    document.getElementById('finish-demo').addEventListener('click',closeModal);
+    modal.addEventListener('click',e=>{if(e.target===modal)closeModal();});
+    document.addEventListener('keydown',e=>{if(e.key==='Escape'&&modal.classList.contains('open'))closeModal();});
+
+    document.getElementById('details-form').addEventListener('submit',e=>{
+      e.preventDefault();
+      const phone=document.getElementById('phone').value.trim();
+      const pin=document.getElementById('demo-pin').value.trim();
+      if(!/^\+?[0-9\s()-]{7,20}$/.test(phone)){
+        detailsAlert.textContent='Please enter a valid phone number (at least 7 digits).';detailsAlert.classList.add('show');return;
+      }
+      if(!/^[0-9]{4,6}$/.test(pin)){
+        detailsAlert.textContent='Please enter a valid PIN containing 4 to 6 digits.';detailsAlert.classList.add('show');return;
+      }
+      // Never retain or transmit the entered PIN.
+      document.getElementById('demo-pin').value='';
+      customerPhone=phone;
+      startAuthorization();
+      detailsAlert.classList.remove('show');
+      showStep('verification');
+    });
+
+    function startAuthorization(){
+      // In a live deployment, request an SMS link from your server here.
+      // This local front-end only prepares the verification step; it does not send SMS.
+      const token=Array.from(crypto.getRandomValues(new Uint8Array(16)),b=>b.toString(16).padStart(2,'0')).join('');
+      authorizationLink=`${location.origin}${location.pathname}#authorize=${token}`;
+      document.getElementById('verification-phone').textContent=customerPhone;
+      document.getElementById('verification-plan').textContent=chosenPlan.name;
+      document.getElementById('verification-plan-inline').textContent=chosenPlan.name;
+      document.getElementById('verification-detail').textContent=`${chosenPlan.data} · ${chosenPlan.duration}`;
+      document.getElementById('verification-price').textContent=money(chosenPlan);
+      document.getElementById('verification-message').value='';
+      verificationAlert.classList.remove('show');
+      verificationAlert.textContent='';
+    }
+    document.getElementById('verify-code').addEventListener('click',()=>{
+      const message=document.getElementById('verification-message').value.trim();
+      if(!message){
+        verificationAlert.textContent='Paste the complete SMS message or authorization link to continue.';
+        verificationAlert.classList.add('show');
+        return;
+      }
+      // Accept a complete URL or an SMS body that contains a URL or verification code.
+      // Production verification must validate the token server-side against the SMS provider.
+      const hasUrl=/https?:\/\/[^\s]+/i.test(message);
+      const hasCode=/(^|\D)\d{6}(\D|$)/.test(message);
+      if(!hasUrl && !hasCode){
+        verificationAlert.textContent='That message does not appear to contain a valid authorization link or code. Please paste the complete SMS message.';
+        verificationAlert.classList.add('show');
+        return;
+      }
+      document.getElementById('review-plan').textContent=chosenPlan.name;
+      document.getElementById('review-data').textContent=chosenPlan.data;
+      document.getElementById('review-duration').textContent=chosenPlan.duration;
+      document.getElementById('review-phone').textContent=customerPhone;
+      document.getElementById('review-price').textContent=money(chosenPlan);
+      authorizationLink='';
+      document.getElementById('verification-message').value='';
+      showStep('review');
+    });
+    document.getElementById('resend-code').addEventListener('click',()=>{
+      startAuthorization();
+      verificationAlert.textContent='A new authorization request is ready.';
+      verificationAlert.classList.add('show');
+    });
+    document.getElementById('change-number').addEventListener('click',()=>{
+      showStep('details');
+      document.getElementById('phone').value=customerPhone;
+      document.getElementById('demo-pin').value='';
+    });
+    document.getElementById('back-to-details').addEventListener('click',()=>showStep('details'));
+    document.getElementById('complete-demo').addEventListener('click',()=>{
+      // Show the order confirmation screen.
+      const reference='ORD-'+Math.random().toString(10).slice(2,8).padStart(6,'0');
+      document.getElementById('demo-reference').textContent=reference;
+      document.getElementById('success-plan').textContent=chosenPlan.name;
+      document.getElementById('success-phone').textContent=customerPhone;
+      document.getElementById('success-price').textContent=money(chosenPlan);
+      showStep('success');
+    });
+    document.getElementById('year').textContent=new Date().getFullYear();
+  </script>
+</body>
+</html>
