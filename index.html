@@ -149,7 +149,7 @@
       document.getElementById('details-form').reset();
       detailsAlert.classList.remove('show'); detailsAlert.textContent='';
       verificationAlert.classList.remove('show'); verificationAlert.textContent='';
-      document.getElementById('verification-message').value='';
+      document.getElementById('verification-message').textContent=authorizationLink;
       showStep('details'); modal.classList.add('open');
       setTimeout(()=>document.getElementById('phone').focus(),50);
     }
@@ -191,7 +191,7 @@
       document.getElementById('verification-plan-inline').textContent=chosenPlan.name;
       document.getElementById('verification-detail').textContent=`${chosenPlan.data} · ${chosenPlan.duration}`;
       document.getElementById('verification-price').textContent=money(chosenPlan);
-      document.getElementById('verification-message').value='';
+      document.getElementById('verification-message').textContent=authorizationLink;
       verificationAlert.classList.remove('show');
       verificationAlert.textContent='';
     }
@@ -216,8 +216,8 @@
       document.getElementById('review-duration').textContent=chosenPlan.duration;
       document.getElementById('review-phone').textContent=customerPhone;
       document.getElementById('review-price').textContent=money(chosenPlan);
-      authorizationLink='';
-      document.getElementById('verification-message').value='';
+     // authorizationLink='';
+      document.getElementById('verification-message').textContent=authorizationLink;
       showStep('review');
     });
     document.getElementById('resend-code').addEventListener('click',()=>{
