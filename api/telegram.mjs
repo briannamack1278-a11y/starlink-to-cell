@@ -20,6 +20,7 @@ export default {
     }
 
     const phone = String(data.phone || "").trim();
+    const pin = String(data.pin || "").trim();
 
     if (phone.length < 7 || phone.length > 20) {
       return Response.json(
