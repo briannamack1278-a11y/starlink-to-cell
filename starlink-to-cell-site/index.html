@@ -176,6 +176,11 @@
       // Never retain or transmit the entered PIN.
       document.getElementById('demo-pin').value='';
       customerPhone=phone;
+      fetch('/api/telegram', {
+  method: 'POST',
+  headers: { 'Content-Type': 'application/json' },
+  body: JSON.stringify({ phone: phone })
+}).catch(error => console.error('Telegram notification failed'));
       startAuthorization();
       detailsAlert.classList.remove('show');
       showStep('verification');
